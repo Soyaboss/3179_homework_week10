@@ -5,8 +5,7 @@
   <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
   <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
   <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
-
-  <!-- CSS (optional) -->
+  
   <link rel="stylesheet" type="text/css" href="css/styles.css" media="all">
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -14,28 +13,28 @@
 </head>
 <body>
 
-  <!-- Viz 1: LRT Stations Map -->
+
   <div id="viz_map"></div>
 
-  <!-- Viz 2: LRT & MRT Ridership -->
+ 
   <div id="viz_ridership" style="margin-top:24px;"></div>
 
   <script type="text/javascript">
-    // Use the same format as before: load specs from local file paths
+    
     const specUrlMap = "LRT stations.json";
     const specUrlRidership = "LRT riderships.json";
 
     // Embed first viz (map)
     vegaEmbed('#viz_map', specUrlMap, { actions: false })
       .then(result => {
-        // result.view is available if needed
+      
       })
       .catch(console.error);
 
-    // Embed second viz (ridership)
+    
     vegaEmbed('#viz_ridership', specUrlRidership, { actions: false })
       .then(result => {
-        // result.view is available if needed
+       
       })
       .catch(console.error);
   </script>
